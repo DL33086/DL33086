@@ -1,16 +1,12 @@
-## Hi there 👋
+👋 Hi，我是 DL33086
+✈️ 方向：FPV穿越机、无人机航测、OpenDroneMap三维重建、飞控仿真
+🛠 技能
+- FPV模拟器调试、遥控器校准
+- 航测外业拍照、正射影像与三维模型重建
+- 西门子S7-1200 PLC（恒压供水毕设）
+- 实操记录、流程文档整理
 
-<!--
-**DL33086/DL33086** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📂 项目清单
+- OpenDroneMap 航测三维重建
+- FPV穿越机仿真调试笔记
+- S7-1200 恒压供水毕业设计
